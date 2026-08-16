@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FF6B35'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 12v12c0 2.2 1.8 4 4 4h0c2.2 0 4-1.8 4-4V12'/%3E%3Cline x1='24' y1='12' x2='24' y2='20'/%3E%3Cline x1='28' y1='12' x2='28' y2='20'/%3E%3Cpath d='M26 28v14'/%3E%3Cpath d='M38 12c0 6-2 10-2 14s2 4 2 4v12'/%3E%3C/g%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FF6B35'/%3E%3Cg fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 12v12c0 2.2 1.8 4 4 4h0c2.2 0 4-1.8 4-4V12'/%3E%3Cline x1='24' y1='12' x2='24' y2='20'/%3E%3Cline x1='28' y1='12' x2='28' y2='20'/%3E%3Cpath d='M26 28v14'/%3E%3Cpath d='M38 12c0 6-2 10-2 14s2 4 2 4v12'/%3E%3C/g%3E%3C/svg%3E">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Primary Meta Tags -->
+    <title>Carrinho de Compras | FastFood Delivery - Finalize seu Pedido</title>
+    <meta name="title" content="Carrinho de Compras | FastFood Delivery - Finalize seu Pedido">
+    <meta name="description" content="Revise os itens do seu carrinho de compras e finalize seu pedido de delivery. Comida deliciosa com entrega rápida pelo FastFood.">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="language" content="pt-BR">
+    <link rel="canonical" href="https://www.fastfood.com/pages/cart.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.fastfood.com/pages/cart.html">
+    <meta property="og:title" content="Carrinho de Compras | FastFood Delivery">
+    <meta property="og:description" content="Revise os itens e finalize seu pedido de delivery.">
+    <meta property="og:site_name" content="FastFood Delivery">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Carrinho de Compras | FastFood Delivery">
+    <meta name="twitter:description" content="Revise os itens e finalize seu pedido de delivery.">
+
+    <!-- Hreflang -->
+    <link rel="alternate" hreflang="pt-BR" href="https://www.fastfood.com/pages/cart.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.fastfood.com/pages/cart.html">
+
+    <!-- Breadcrumb Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Início",
+                "item": "https://www.fastfood.com/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Carrinho"
+            }
+        ]
+    }
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Poppins', 'sans-serif'] },
+                    colors: {
+                        primary: '#FF6B35',
+                        secondary: '#F7C59F',
+                        dark: '#2D3436',
+                        light: '#F9F9F9'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-sans">
+    <!-- Breadcrumb (visible) -->
+    <nav class="bg-gray-100 py-2" aria-label="Breadcrumb">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <ol class="flex items-center gap-2 text-sm text-gray-500">
+                <li><a href="../index.html" class="hover:text-primary transition">Início</a></li>
+                <li><i class="fas fa-chevron-right text-xs mx-2" aria-hidden="true"></i></li>
+                <li class="text-dark font-medium">Carrinho</li>
+            </ol>
+        </div>
+    </nav>
+
+    <nav class="bg-white shadow-md sticky top-0 z-50" aria-label="Navegação principal">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="../index.html" class="flex items-center gap-2" aria-label="FastFood Delivery - Página Inicial">
+                    <div class="bg-primary text-white p-2 rounded-lg"><i class="fas fa-utensils text-xl" aria-hidden="true"></i></div>
+                    <span class="text-2xl font-bold text-dark">Fast<span class="text-primary">Food</span></span>
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="../index.html" class="text-gray-600 hover:text-primary font-medium transition">Início</a>
+                    <a href="restaurants.html" class="text-gray-600 hover:text-primary font-medium transition">Restaurantes</a>
+                    <a href="orders.html" class="text-gray-600 hover:text-primary font-medium transition">Meus Pedidos</a>
+                </div>
+                <div class="flex items-center gap-4">
+                    <a href="cart.html" class="relative p-2 hover:bg-gray-100 rounded-full transition" aria-label="Carrinho de compras">
+                        <i class="fas fa-shopping-bag text-xl text-dark" aria-hidden="true"></i>
+                        <span id="cart-count" class="absolute -top-1 -right-1 bg-primary text-white text-xs rounded-full h-5 w-5 flex items-center justify-center font-bold" aria-label="0 itens no carrinho">0</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <h1 class="text-3xl font-bold text-dark mb-8">Carrinho de Compras</h1>
+        <div class="grid lg:grid-cols-3 gap-8">
+            <div class="lg:col-span-2">
+                <div id="cart-items" role="list">
+                    <!-- Cart items injected by JS -->
+                </div>
+                <div id="empty-cart" class="text-center py-16 hidden">
+                    <i class="fas fa-shopping-bag text-6xl text-gray-300 mb-4" aria-hidden="true"></i>
+                    <h2 class="text-2xl font-bold text-gray-400 mb-2">Seu carrinho está vazio</h2>
+                    <p class="text-gray-400 mb-6">Adicione pratos deliciosos dos nossos restaurantes</p>
+                    <a href="restaurants.html" class="bg-primary text-white px-6 py-3 rounded-full font-medium hover:bg-orange-600 transition inline-block">Ver Restaurantes</a>
+                </div>
+            </div>
+            <div>
+                <div class="bg-white rounded-2xl shadow-md p-6 sticky top-20">
+                    <h2 class="text-lg font-bold text-dark mb-4">Resumo do Pedido</h2>
+                    <div class="space-y-2 text-sm">
+                        <div class="flex justify-between">
+                            <span class="text-gray-500">Subtotal</span>
+                            <span id="subtotal" class="font-medium">R$ 0,00</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-gray-500">Taxa de Entrega</span>
+                            <span id="delivery-fee" class="font-medium">R$ 4,99</span>
+                        </div>
+                        <hr class="my-4">
+                        <div class="flex justify-between text-lg">
+                            <span class="font-bold text-dark">Total</span>
+                            <span id="total" class="font-bold text-primary">R$ 0,00</span>
+                        </div>
+                    </div>
+                    <a href="checkout.html" id="checkout-btn" class="block mt-6 bg-primary text-white text-center py-3 rounded-full font-medium hover:bg-orange-600 transition">Finalizar Pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-gray-900 text-gray-300 py-8" role="contentinfo">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-sm">&copy; FastFood Delivery. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/app.js"></script>
+    <script>renderCart();</script>
+</body>
+</html>

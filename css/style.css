@@ -1,0 +1,112 @@
+/* Custom styles for FastFood Delivery */
+
+html { scroll-behavior: smooth; }
+
+/* Card hover effects */
+.restaurant-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.restaurant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+}
+
+/* Category hover */
+.category-item {
+    transition: all 0.3s ease;
+}
+.category-item:hover {
+    transform: scale(1.05);
+}
+
+/* Dish card */
+.dish-card {
+    transition: all 0.3s ease;
+}
+.dish-card:hover {
+    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* Button animations */
+.btn-primary {
+    transition: all 0.3s ease;
+}
+.btn-primary:hover {
+    transform: scale(1.02);
+}
+
+/* Quantity buttons */
+.qty-btn {
+    transition: all 0.2s ease;
+}
+.qty-btn:hover {
+    background-color: #FF6B35;
+    color: white;
+}
+
+/* Loading animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.fade-in {
+    animation: fadeIn 0.5s ease forwards;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: #FF6B35;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #e55a2b;
+}
+
+/* Toast notification */
+.toast {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #2D3436;
+    color: white;
+    padding: 16px 24px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    z-index: 9999;
+    animation: slideIn 0.3s ease;
+}
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+/* Status badge */
+.status-badge {
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.status-preparing { background: #FFF3CD; color: #856404; }
+.status-delivering { background: #D1ECF1; color: #0C5460; }
+.status-delivered { background: #D4EDDA; color: #155724; }
+.status-cancelled { background: #F8D7DA; color: #721C24; }
+
+/* Image overlay */
+.img-overlay {
+    position: relative;
+    overflow: hidden;
+}
+.img-overlay img {
+    transition: transform 0.5s ease;
+}
+.img-overlay:hover img {
+    transform: scale(1.1);
+}

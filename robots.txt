@@ -1,0 +1,11 @@
+# FastFood Delivery - robots.txt
+# https://www.fastfood.com/robots.txt
+
+User-agent: *
+Allow: /
+Disallow: /pages/cart.html
+Disallow: /pages/checkout.html
+Disallow: /pages/orders.html
+
+# Sitemap
+Sitemap: https://www.fastfood.com/sitemap.xml
